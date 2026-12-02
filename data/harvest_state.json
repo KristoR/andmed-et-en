@@ -1,0 +1,23 @@
+{
+  "universities": {
+    "ut": {
+      "last_harvest_date": "2026-12-02",
+      "sets": [],
+      "total_records_harvested": 0
+    },
+    "taltech": {
+      "last_harvest_date": "2026-12-02",
+      "sets": [],
+      "total_records_harvested": 1505
+    },
+    "tlu": {
+      "last_harvest_date": "2026-12-02",
+      "sets": [
+        "classification:37",
+        "classification:43"
+      ],
+      "total_records_harvested": 14434
+    }
+  },
+  "last_run": "2026-12-02T02:04:14.142802"
+}
